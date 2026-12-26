@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Lovee You Chinnuuu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-label="Animated particle portrait"></canvas>
+
+    <section class="video-intro" id="videoIntro" aria-label="Opening video">
+      <video id="introVideo" class="intro-video" autoplay muted playsinline preload="auto">
+        <source src="intro-video.mp4" type="video/mp4">
+        <source src="intro-video.webm" type="video/webm">
+      </video>
+      <div class="video-shade"></div>
+      <div class="video-loading" id="videoLoading">A little surprise is waiting…</div>
+    </section>
+
+    <section class="letter-screen" id="letterScreen" aria-label="A handwritten love letter" aria-hidden="true">
+      <div class="letter-sparkles" aria-hidden="true">✦　♡　✧　♡　✦</div>
+      <div class="envelope-wrap">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <article class="letter-paper">
+            <div class="letter-inner">
+              <h2>To my love Chinnuuu <span>🥰❤️</span></h2>
+              <p>You know, sometimes I just think about how lucky I am to have you in my life. Your smile, your little talks, your cuteness, your silly moments… even the smallest things about you make my days brighter.</p>
+              <p>I want you to always remember is that you mean so much to me.</p>
+              <p>I want to keep making memories with you, laughing with you, irritating you a little, making you smile and giving you a thousand reasons to feel loved. 🥰</p>
+              <p>No matter how ordinary a day is, having you in it makes it special.</p>
+              <p>And if I could give you one thing, it would be the ability to see yourself through my eyes, just for a moment. Then you'd understand how precious you are to me. ❤️</p>
+              <p class="letter-love">I lovee you sooooo much, Chinnuuu! 💗🥰😘</p>
+              <p class="letter-signoff">Always your playful Cookie,<br><strong>Forever yours Nannaa . ❤️</strong></p>
+              <p class="letter-footer">This little surprise is just one tiny way of showing how much you mean to me. There's so much more in my heart. 💗</p>
+              <button class="letter-continue" id="letterContinue">One more surprise for you ♡</button>
+            </div>
+          </article>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="heart-seal">♥</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro hidden-before-video" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow">A LITTLE SURPRISE</div>
+        <div class="for-chinnuu">for chinnuu <span>♡</span></div>
+        <h1>Make a moment<br>out of a photo.</h1>
+        <p>Choose a picture and let the dots tell the story.</p>
+        <label class="upload-button" for="photoInput">Choose a photo</label>
+        <input id="photoInput" type="file" accept="image/*">
+        <div class="file-name" id="fileName">No photo selected</div>
+        <button id="startButton" disabled>Start the surprise <span>↗</span></button>
+        <div class="hint">Best with a clear portrait · Your photo stays on this device</div>
+      </div>
+    </section>
+
+    <div class="final-message" id="finalMessage" aria-live="polite">I lovee youu chinnuuu 💗🥰😘</div>
+    <div class="loading" id="loading" aria-live="polite">Preparing your little surprise…</div>
+    <div class="ending-actions" id="endingActions">
+      <button class="replay" id="replayButton" hidden>Replay ↻</button>
+      <button class="another-photo" id="anotherPhotoButton" hidden>Another photo ♡</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
